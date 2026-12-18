@@ -1,0 +1,937 @@
+VIRTY — CONTRATTO DI LICENZA CON L'UTENTE FINALE (EULA)
+VIRTY — END USER LICENSE AGREEMENT (EULA)
+
+Versione 1.0 — dicembre 2026
+Version 1.0 — December 2026
+
+Il testo italiano è quello che fa fede. La traduzione inglese è fornita per comodità.
+The Italian text is the binding one. The English translation is provided for convenience.
+
+Copyright © Antonino Miccio. Tutti i diritti riservati. / All rights reserved.
+
+================================================================================
+PARTE I — ITALIANO
+================================================================================
+
+LEGGERE ATTENTAMENTE. Il contratto si conclude quando l'Utente, prima di
+installare o attivare Virty, seleziona la casella «Accetto il contratto di
+licenza» nel programma di installazione, nel Software o nella pagina di
+acquisto. Con una seconda e separata selezione il Licenziatario approva
+specificamente le clausole elencate al punto 19. Se l'Utente non accetta, non
+deve installare né usare Virty. Una copia di questo contratto resta
+disponibile nella cartella di installazione e sul Sito.
+
+1. DEFINIZIONI
+
+1.1 «Licenziante»: Antonino Miccio, autore e titolare di tutti i diritti su
+    Virty. I recapiti sono indicati al punto 18.
+1.2 «Licenziatario» o «Utente»: la persona fisica o giuridica che installa o
+    usa Virty. Chi accetta il contratto per conto di un'azienda o di un ente
+    dichiara di avere il potere di farlo, e in tal caso il Licenziatario è
+    l'azienda o l'ente.
+1.3 «Software» o «Virty»: il programma Virty per Windows e macOS, in forma
+    eseguibile. Comprende l'installatore, gli aggiornamenti, la
+    documentazione, i componenti accessori (come l'agente temporaneo per il P2V
+    remoto) e i File di licenza.
+1.4 «Chiave di licenza»: il codice nel formato VRTY-XXXX-XXXX-XXXX-XXXX che il
+    Licenziante consegna dopo l'acquisto o negli altri casi da lui stabiliti.
+1.5 «Licenza»: il diritto d'uso del Software acquistato dal Licenziatario,
+    identificato da una Chiave di licenza, con l'Edizione, il tipo, la durata
+    e il numero massimo di PC indicati nel File di licenza.
+1.6 «PC»: il singolo computer, fisico o virtuale, identificato dal Software
+    tramite un codice derivato dall'hardware e dal sistema operativo
+    («codice macchina»).
+1.7 «Edizione»: Basic oppure Pro, come descritte al punto 3.
+1.8 «Aggiornamenti»: le nuove versioni del Software che il Licenziante pubblica
+    dopo la versione acquistata.
+1.9 «File di licenza»: il file firmato digitalmente dal Licenziante, ottenuto
+    dal Software tramite il server licenze, che abilita la Licenza su un
+    determinato PC.
+1.10 «Consumatore»: la persona fisica che agisce per scopi estranei
+    all'attività imprenditoriale, commerciale, artigianale o professionale
+    eventualmente svolta (art. 3 del D.lgs. 6 settembre 2005, n. 206, «Codice
+    del consumo»).
+1.11 «Periodo di aggiornamento»: i 12 (dodici) mesi dalla data di inizio
+    indicata nel File di licenza, o il periodo più lungo acquistato con un
+    rinnovo.
+1.12 «Sito»: il sito web o la pagina di download indicati dal Licenziante per
+    il Software.
+1.13 «Offerta»: il preventivo, l'ordine o la pagina di acquisto accettati dal
+    Licenziatario.
+
+2. CONCESSIONE DELLA LICENZA
+
+2.1 Il Licenziante concede al Licenziatario una licenza d'uso non esclusiva,
+    non trasferibile (salvo quanto previsto al punto 6) e non sublicenziabile,
+    limitata all'Edizione, al tipo di licenza, alla durata e al numero di PC
+    indicati nel File di licenza.
+2.2 Il Software è concesso in licenza, non venduto. Il Licenziante resta
+    titolare di tutti i diritti di proprietà intellettuale sul Software, sul
+    nome «Virty», sui loghi e sulla documentazione. Tutti i diritti non
+    concessi espressamente sono riservati.
+2.3 Il Licenziatario può usare il Software per le proprie attività interne e
+    per eseguire migrazioni per conto dei propri clienti, purché ogni PC su
+    cui il Software è attivato sia coperto da una Licenza valida, entro il
+    numero di PC previsto. Il Software può essere usato solo dal Licenziatario
+    e dai suoi dipendenti e collaboratori che agiscono per suo conto: i clienti
+    del Licenziatario non sono autorizzati a usarlo. Se il Software è attivato
+    su un PC del cliente, il Licenziatario deve disattivarlo al termine del
+    servizio. L'agente temporaneo per il P2V può essere installato, senza
+    Licenza aggiuntiva, sui computer da migrare solo per la durata della
+    migrazione. Il Licenziatario garantisce di avere l'autorizzazione del
+    titolare dei computer da migrare e dei sistemi di destinazione.
+
+3. EDIZIONI
+
+3.1 Basic: consente le migrazioni da Hyper-V a Proxmox VE e da Proxmox VE a
+    Hyper-V, con le relative funzioni di supporto. Non consente le altre
+    direzioni di migrazione né le funzioni riservate all'Edizione Pro.
+3.2 Pro: consente le funzioni indicate per l'Edizione Pro ai sensi del punto
+    3.3, comprese le altre direzioni di migrazione (per esempio VMware ESXi,
+    P2V di computer fisici, altre piattaforme di virtualizzazione) e le
+    funzioni avanzate disponibili nella versione in uso.
+3.3 L'elenco preciso delle funzioni di ciascuna Edizione è quello indicato sul
+    Sito al momento dell'acquisto, ed è riportato nella conferma d'ordine
+    inviata via email. Il Licenziante può aggiungere funzioni alle Edizioni
+    negli Aggiornamenti. Non toglierà a una Licenza già acquistata, per le
+    versioni comprese nella Licenza, una funzione che era compresa nella sua
+    Edizione al momento dell'acquisto, salvo che ciò sia necessario per
+    modifiche di prodotti o servizi di terzi, per motivi di sicurezza o per
+    obblighi di legge.
+
+4. PROVA GRATUITA (TRIAL)
+
+4.1 Il Software può essere provato gratuitamente per 15 (quindici) giorni dalla
+    prima attivazione della prova su un PC. Per attivare la prova serve una
+    connessione a Internet, come previsto al punto 6.2.
+4.2 Durante la prova sono disponibili solo le funzioni dell'Edizione Basic.
+4.3 Alla scadenza della prova, senza una Licenza valida, il Software si blocca
+    e non permette di avviare nuove migrazioni o altre operazioni, salvo
+    quanto previsto al punto 6.9.
+4.4 La prova serve solo a valutare il Software ed è concessa una sola volta
+    per PC. È vietato reinstallare il Software, modificare l'identità del PC,
+    usare nuovi PC fisici o virtuali o altri accorgimenti per ottenere nuove
+    prove. Non è consentito usare prove successive, anche su PC diversi, per
+    usare il Software in modo continuativo senza acquistare una Licenza. Il
+    Licenziante può rifiutare o interrompere le prove che ritiene abusive.
+4.5 La prova è fornita «così com'è», senza alcuna garanzia e senza assistenza.
+
+5. TIPI DI LICENZA E RECESSO
+
+5.1 Licenza annuale: dà diritto all'uso del Software e agli Aggiornamenti per
+    12 (dodici) mesi dalla data di inizio indicata nel File di licenza. Alla
+    scadenza, se non viene rinnovata, il Software si blocca come previsto al
+    punto 4.3.
+5.2 Licenza perpetua: dà diritto all'uso a tempo indeterminato delle versioni
+    del Software pubblicate durante il Periodo di aggiornamento. Le versioni
+    pubblicate dopo questo periodo non sono comprese. Per ottenerle il
+    Licenziatario deve acquistare il rinnovo degli aggiornamenti, se offerto.
+    Il Software continua a funzionare con le versioni comprese anche dopo la
+    fine del Periodo di aggiornamento. Per il Consumatore resta fermo quanto
+    previsto al punto 12.3.
+5.3 I prezzi, le condizioni di pagamento e di rinnovo sono quelli indicati
+    nell'Offerta e non fanno parte di questo contratto, salvo diverso accordo
+    scritto.
+5.4 Il Consumatore che acquista una Licenza a distanza può recedere dal
+    contratto, senza indicarne le ragioni, entro 14 (quattordici) giorni dalla
+    sua conclusione, inviando al Licenziante, all'indirizzo email indicato al
+    punto 18, una dichiarazione esplicita, anche usando il modulo allegato. Il
+    Licenziante rimborsa tutti i pagamenti ricevuti entro 14 (quattordici)
+    giorni dal ricevimento del recesso, con lo stesso mezzo di pagamento usato
+    dal Consumatore, salvo diverso accordo, e senza costi per lui.
+5.5 Il Consumatore perde il diritto di recesso se, prima della consegna della
+    Chiave di licenza, ha chiesto espressamente che la fornitura inizi durante
+    il periodo di recesso, ha dichiarato di sapere che in questo modo perde il
+    diritto di recesso, e il Licenziante gli ha confermato il consenso e la
+    dichiarazione su supporto durevole, per esempio via email (art. 59, comma
+    1, lettera o), Codice del consumo). Se manca una di queste condizioni, il
+    recesso resta possibile anche dopo l'attivazione.
+5.6 Dopo il recesso il Licenziante disattiva la Licenza e il Consumatore deve
+    smettere di usare il Software. Al Licenziatario che non è Consumatore non
+    spetta alcun diritto di recesso, salvo diverso accordo scritto.
+
+6. LEGAME AL PC, ATTIVAZIONE E TRASFERIMENTO
+
+6.1 Ogni Licenza vale per il numero di PC indicato nel File di licenza.
+6.2 La Licenza e la prova si attivano solo via Internet, tramite il server
+    licenze del Licenziante (https://license.antoninomiccio.com). Non è
+    prevista l'attivazione senza Internet. Per l'attivazione, per la prova e
+    per le verifiche periodiche del punto 6.3 il PC deve potersi collegare a
+    Internet e raggiungere il server licenze.
+6.3 Le Licenze verificano periodicamente la propria validità con il server
+    licenze, di norma ogni 7 (sette) giorni. Se la verifica non è possibile,
+    il Software continua a funzionare per un periodo di tolleranza, di norma
+    30 (trenta) giorni. Trascorso questo periodo senza alcuna verifica
+    riuscita, il Software si blocca come previsto al punto 4.3 finché la
+    verifica non torna possibile. Gli intervalli effettivi sono indicati nel
+    File di licenza e non possono essere meno favorevoli di quelli sopra
+    indicati.
+6.4 Il Licenziatario può spostare una Licenza su un altro PC disattivandola
+    prima sul PC precedente, dal Software o tramite il Licenziante. Se il PC
+    precedente non è più disponibile, il Licenziante può chiedere una
+    dichiarazione scritta che il Software è stato disinstallato. Il
+    Licenziante può rifiutare spostamenti frequenti o anomali che indichino un
+    uso contrario al punto 6.1.
+6.5 Le modifiche importanti all'hardware o la reinstallazione del sistema
+    operativo possono cambiare il codice macchina e richiedere una nuova
+    attivazione. In questi casi il Licenziatario può contattare il
+    Licenziante, che di norma libera la vecchia attivazione.
+6.6 La Licenza annuale non può essere ceduta a terzi senza il consenso scritto
+    del Licenziante, che non lo nega senza motivo in caso di cessione
+    dell'azienda o del ramo d'azienda del Licenziatario. La Licenza perpetua
+    può essere ceduta a un terzo solo per intero, per tutti i PC che
+    comprende, a condizione che il cedente la disattivi su tutti i PC e non
+    conservi copie utilizzabili del Software, che il cessionario accetti
+    questo contratto e che il Licenziante riceva una comunicazione scritta con
+    i dati del cessionario. Il Licenziante intesta quindi la Licenza al
+    cessionario. In nessun caso una Licenza valida per più PC può essere divisa
+    tra più soggetti.
+6.7 Ogni istanza del Software in esecuzione su un PC, fisico o virtuale, conta
+    come un PC distinto, anche se ottenuta clonando, copiando o ripristinando
+    una macchina virtuale o un'immagine disco, e anche se il codice macchina
+    risulta identico. È vietato usare cloni, copie, snapshot, ripristini o
+    modifiche della data e dell'ora di sistema per usare il Software su più PC
+    di quelli consentiti, per prolungare la prova o la durata di una Licenza o
+    per evitare la verifica periodica.
+6.8 Se il server licenze resta irraggiungibile per cause che dipendono dal
+    Licenziante oltre il periodo di tolleranza del punto 6.3, il Licenziante,
+    senza costi per il Licenziatario, ripristina il servizio oppure pubblica
+    un Aggiornamento o una proroga che evita il blocco del Software per chi ha
+    una Licenza valida. Se il Licenziante cessa definitivamente di gestire il
+    server licenze, lo comunica con almeno 90 (novanta) giorni di anticipo e
+    mette a disposizione senza costi un Aggiornamento che consente di usare
+    senza verifica online le Licenze perpetue e, fino alla loro scadenza, le
+    Licenze annuali.
+6.9 Il blocco previsto ai punti 4.3, 5.1 e 6.3 impedisce di avviare nuove
+    operazioni ma non interrompe un'operazione già in corso, che può essere
+    completata. Anche a Software bloccato restano disponibili la consultazione
+    dei registri, l'inserimento di una Chiave di licenza, la disattivazione
+    della Licenza e le impostazioni. Il Software avvisa l'Utente almeno 7
+    (sette) giorni prima della scadenza della prova, della Licenza annuale o
+    del periodo di tolleranza.
+
+7. LIMITAZIONI
+
+7.1 Salvo quanto consentito da norme di legge inderogabili (in particolare
+    dagli articoli 64-ter e 64-quater della legge 22 aprile 1941, n. 633, che
+    attuano la direttiva 2009/24/CE), il Licenziatario non può:
+    a) decompilare, disassemblare o tentare di ricavare il codice sorgente
+       del Software;
+    b) modificare, tradurre o creare opere derivate dal Software;
+    c) eludere, disattivare o alterare il sistema di licenza, la prova, la
+       verifica della firma o il codice macchina, né aiutare altri a farlo;
+    d) creare, distribuire o usare chiavi, licenze o File di licenza non
+       emessi dal Licenziante;
+    e) distribuire, vendere, noleggiare, prestare, concedere in sublicenza o
+       mettere a disposizione di terzi il Software o la Chiave di licenza,
+       anche come servizio online, salvo quanto consentito dai punti 2.3, 6.6
+       e 7.3;
+    f) rimuovere o alterare gli avvisi di copyright, i marchi o la firma
+       digitale del Software.
+7.2 Il Licenziatario può fare le copie del Software strettamente necessarie
+    all'installazione e una copia di riserva.
+7.3 La pubblicazione dei file di installazione in un repository pubblico non
+    concede diritti ulteriori rispetto a questo contratto, salvo i diritti
+    minimi di visualizzazione e di copia all'interno della piattaforma previsti
+    dai termini del servizio che la ospita.
+
+8. COMPONENTI DI TERZI
+
+8.1 Il Software contiene librerie di terzi distribuite con licenze open source
+    (per esempio MIT, Apache 2.0, BSD). I relativi avvisi sono riportati nel
+    file THIRD-PARTY-NOTICES.txt distribuito con il Software. Per quei
+    componenti valgono le rispettive licenze, che prevalgono su questo
+    contratto nei limiti in cui lo richiedono.
+8.2 Alcuni strumenti esterni non fanno parte del Software e non sono
+    distribuiti con esso: per esempio qemu-img, i driver VirtIO e gli strumenti
+    degli hypervisor. Quando il Software li scarica, lo fa dalle fonti indicate
+    nel file THIRD-PARTY-NOTICES.txt, verificandone ove possibile l'integrità,
+    e quei componenti restano soggetti alle proprie licenze (per esempio GPL).
+    Il Licenziante non risponde del contenuto e del funzionamento di tali
+    componenti, ma resta responsabile, nei limiti del punto 13, della scelta
+    della fonte e dell'integrazione con il Software.
+8.3 I nomi Hyper-V, Windows, Proxmox, VMware, ESXi, XCP-ng, XenServer, KVM,
+    macOS e gli altri marchi citati appartengono ai rispettivi titolari. Virty
+    non è affiliato né approvato da essi.
+
+9. AGGIORNAMENTI E ASSISTENZA
+
+9.1 Il Software può controllare la disponibilità di Aggiornamenti e
+    proporne l'installazione. Gli Aggiornamenti sono firmati digitalmente.
+9.2 Gli Aggiornamenti sono soggetti a questo contratto. Se un Aggiornamento è
+    accompagnato da una nuova versione del contratto, questa è mostrata
+    all'Utente prima dell'installazione e si applica solo se l'Utente la
+    accetta. In caso contrario l'Utente può continuare a usare la versione già
+    installata alle condizioni precedenti.
+9.3 L'assistenza non è compresa nella Licenza, salvo diverso accordo
+    scritto.
+
+10. DATI E PRIVACY
+
+10.1 Titolare del trattamento è il Licenziante (recapiti al punto 18).
+10.2 Dati trattati: la Chiave di licenza; il codice macchina, che è un dato
+     personale pseudonimo; il nome del PC, se indicato; la versione del
+     Software; i dati della Licenza; l'indirizzo IP e la data e l'ora di ogni
+     richiesta al server licenze; per gli acquisti, i dati anagrafici, di
+     contatto, di fatturazione e di pagamento. Per la prova vengono inviati
+     solo il codice macchina e la versione, e il server registra l'indirizzo
+     IP e la data. La lettura degli identificativi del PC è strettamente
+     necessaria per fornire il servizio richiesto dall'Utente (art. 122 del
+     D.lgs. 30 giugno 2003, n. 196).
+10.3 Finalità e basi giuridiche (Regolamento UE 2016/679, «GDPR»): gestire
+     prova, attivazione, verifica e spostamento delle Licenze (esecuzione del
+     contratto o di misure precontrattuali, art. 6.1.b); prevenire abusi e
+     tutelare i diritti del Licenziante (legittimo interesse, art. 6.1.f);
+     adempiere agli obblighi fiscali e contabili (obbligo di legge, art.
+     6.1.c). Il conferimento dei dati è necessario: senza di essi la prova e
+     la Licenza non possono essere attivate.
+10.4 Destinatari: i fornitori che trattano i dati per conto del Licenziante
+     come responsabili del trattamento (hosting del server licenze, posta
+     elettronica, piattaforma di vendita e pagamento, consulente contabile) e
+     le autorità, quando la legge lo richiede. I dati non sono venduti né usati
+     per pubblicità. Se un fornitore si trova fuori dallo Spazio economico
+     europeo, il trasferimento avviene sulla base di una decisione di
+     adeguatezza della Commissione europea o di clausole contrattuali tipo.
+10.5 Quando controlla gli Aggiornamenti o scarica i componenti esterni del
+     punto 8.2, il Software si collega anche ai servizi di terzi che ospitano
+     quei file (per esempio GitHub). Questi ricevono l'indirizzo IP del PC e lo
+     trattano come titolari autonomi, secondo le proprie informative.
+10.6 Conservazione: i dati delle Licenze per la durata della Licenza e per non
+     più di 24 mesi dalla sua scadenza o cessazione (per le Licenze perpetue,
+     per non più di 24 mesi dall'ultima verifica); i dati della prova per non
+     più di 24 mesi dall'ultima attività; i dati di fatturazione per 10
+     (dieci) anni, come richiesto dalla legge (art. 2220 c.c.).
+10.7 I dati sulle macchine virtuali, gli host, le credenziali e i dischi
+     migrati restano sul PC dell'Utente e sui sistemi che l'Utente indica. Il
+     Software non li invia al Licenziante. Le password salvate, se l'Utente
+     sceglie di salvarle, restano nell'archivio protetto del sistema operativo
+     (Gestione credenziali di Windows o Portachiavi di macOS).
+10.8 L'interessato può esercitare i diritti di accesso, rettifica,
+     cancellazione, limitazione e portabilità (artt. 15-20 GDPR) scrivendo al
+     Licenziante e può OPPORSI in qualsiasi momento ai trattamenti basati sul
+     legittimo interesse (art. 21 GDPR). Può proporre reclamo al Garante per
+     la protezione dei dati personali (www.garanteprivacy.it).
+
+11. RESPONSABILITÀ DELL'UTENTE
+
+11.1 La migrazione di macchine virtuali e di computer fisici è un'operazione
+     delicata. Prima di ogni migrazione l'Utente deve avere un backup
+     completo, verificato e ripristinabile dei sistemi e dei dati coinvolti.
+11.2 L'Utente è responsabile di scegliere le opzioni, di verificare il
+     risultato della migrazione prima di mettere in produzione i sistemi
+     migrati o di eliminare gli originali, e di avere le licenze necessarie
+     per i sistemi operativi e i programmi migrati.
+11.3 Il Software segnala con avvisi e richieste di conferma le opzioni
+     rischiose, ma lascia la decisione finale all'Utente. Le conseguenze delle
+     scelte confermate dall'Utente restano a suo carico.
+
+12. GARANZIA
+
+12.1 Il Licenziante garantisce di avere il diritto di concedere questa
+     licenza.
+12.2 Fatto salvo il punto 12.1 e quanto previsto da norme inderogabili, il
+     Software è fornito «così com'è» e «come disponibile». Il Licenziante non
+     garantisce che il Software sia privo di errori, che funzioni senza
+     interruzioni, che sia compatibile con ogni configurazione o che ogni
+     migrazione riesca.
+12.3 Se il Licenziatario è un Consumatore, il Licenziante risponde dei difetti
+     di conformità del Software ai sensi degli articoli 135-octies e seguenti
+     del Codice del consumo, e il Consumatore ha diritto ai rimedi ivi
+     previsti (ripristino della conformità, riduzione del prezzo,
+     risoluzione). Il Licenziante fornisce gratuitamente al Consumatore gli
+     aggiornamenti correttivi e di sicurezza necessari a mantenere il Software
+     conforme per la durata della Licenza annuale o, per la Licenza perpetua,
+     per il periodo che il Consumatore può ragionevolmente attendersi. Il
+     limite del Periodo di aggiornamento previsto al punto 5.2 riguarda solo le
+     nuove versioni e le nuove funzioni. I punti 12.2, 13.1, 13.2 e 17.3 non si
+     applicano al Consumatore nella misura in cui escluderebbero o
+     limiterebbero tali diritti.
+
+13. LIMITAZIONE DI RESPONSABILITÀ
+
+13.1 Nei limiti massimi consentiti dalla legge, il Licenziante non risponde
+     di danni indiretti o consequenziali, perdita o corruzione di dati, fermo
+     di sistemi o di attività, mancato guadagno, perdita di clienti o costi di
+     ripristino, derivanti dall'uso o dall'impossibilità di usare il
+     Software.
+13.2 In ogni caso la responsabilità complessiva del Licenziante per qualsiasi
+     danno legato al Software non supera l'importo pagato dal Licenziatario
+     per la Licenza interessata: per la Licenza perpetua, il prezzo di
+     acquisto più gli eventuali rinnovi degli aggiornamenti; per la Licenza
+     annuale, il corrispettivo dell'anno in cui si è verificato l'evento. Per
+     la prova gratuita il Licenziante risponde solo nei casi del punto 13.3.
+13.3 Le limitazioni dei punti 13.1 e 13.2 non si applicano in caso di dolo o
+     colpa grave del Licenziante o di violazione di obblighi derivanti da
+     norme di ordine pubblico (art. 1229 del codice civile), ai danni alla
+     persona, ai diritti del Consumatore previsti al punto 12.3, né negli altri
+     casi in cui la legge non consente di limitare la responsabilità.
+
+14. DURATA E RISOLUZIONE
+
+14.1 Il contratto decorre dalla sua accettazione e resta in vigore: per la
+     prova, fino alla sua scadenza; per le Licenze annuali, fino alla scadenza
+     della Licenza o del suo rinnovo; per le Licenze perpetue, a tempo
+     indeterminato. In ogni caso è salva la risoluzione prevista al punto
+     14.2.
+14.2 Il contratto si risolve di diritto ai sensi dell'art. 1456 del codice
+     civile, quando il Licenziante comunica per iscritto di volersi avvalere
+     di questa clausola, se il Licenziatario:
+     a) elude o altera il sistema di licenza o usa chiavi o File di licenza non
+        emessi dal Licenziante (punti 4.4, 6.7, 7.1 c) e d));
+     b) distribuisce o mette a disposizione di terzi il Software in violazione
+        del punto 7.1 e);
+     c) non paga il corrispettivo dovuto entro 15 (quindici) giorni da un
+        sollecito scritto.
+     Per le altre violazioni dei punti 2.1, 2.3, 6 e 7 il Licenziante può
+     risolvere il contratto se il Licenziatario non vi pone rimedio entro 15
+     (quindici) giorni da una diffida scritta.
+14.3 In caso di risoluzione il Licenziatario deve smettere di usare il
+     Software e disinstallarlo. Alla scadenza della prova o di una Licenza
+     annuale non rinnovata il Software può restare installato, bloccato come
+     previsto al punto 4.3, in attesa di una Licenza. I punti 1, 2.2, 7, 8, 10,
+     11, 12, 13, 14.3, 14.4, 16 e 17 restano validi anche dopo la cessazione.
+14.4 Se il contratto si risolve per inadempimento di un Licenziatario che non
+     è Consumatore, i corrispettivi già pagati restano al Licenziante, salvo
+     il risarcimento del maggior danno. Al Consumatore si applicano le norme di
+     legge. Se il corrispettivo viene rimborsato o stornato per qualsiasi
+     motivo, la Licenza cessa.
+
+15. MODIFICHE DEL CONTRATTO
+
+15.1 Il Licenziante può modificare questo contratto solo per giustificati
+     motivi (adeguamento a norme di legge, sicurezza, evoluzione tecnica del
+     Software o del sistema di licenza) e con le modalità del punto 9.2. La
+     versione nuova vale per gli Aggiornamenti accettati dopo la sua
+     pubblicazione e per i rinnovi successivi. Le modifiche non comportano
+     costi aggiuntivi e non cambiano il prezzo, la durata, l'Edizione o il
+     numero di PC delle Licenze già acquistate.
+15.2 Se una modifica del Software o del contratto incide negativamente, in
+     modo non marginale, sull'uso del Software da parte del Consumatore,
+     questi può risolvere il contratto senza costi entro 30 (trenta) giorni
+     dall'informazione, con il rimborso della parte di prezzo relativa al
+     periodo non goduto.
+
+16. LEGGE APPLICABILE E FORO
+
+16.1 Il contratto è regolato dalla legge italiana. Non si applica la
+     Convenzione di Vienna sulla vendita internazionale di beni mobili. Se il
+     Licenziatario è un Consumatore residente in un altro Stato, la scelta
+     della legge italiana non lo priva della protezione delle norme
+     inderogabili dello Stato in cui risiede.
+16.2 Per le controversie con Licenziatari che non sono Consumatori è
+     competente in via esclusiva il Tribunale di [città da completare]. Per le
+     controversie con Consumatori è competente il giudice del luogo di
+     residenza o di domicilio del Consumatore, e il Consumatore residente in un
+     altro Stato dell'Unione europea può agire anche davanti ai giudici del
+     proprio Stato.
+
+17. DISPOSIZIONI FINALI
+
+17.1 Se una clausola risulta invalida, le altre restano valide.
+17.2 Il mancato esercizio di un diritto non vale come rinuncia.
+17.3 Questo contratto, insieme al File di licenza e all'eventuale Offerta
+     accettata, costituisce l'intero accordo tra le parti sul Software.
+17.4 Il Licenziatario acconsente fin d'ora, ai sensi dell'art. 1407 del codice
+     civile, che il Licenziante ceda questo contratto e le Licenze a
+     un'impresa o società da lui costituita o controllata, o all'acquirente
+     dell'attività relativa al Software, senza che ciò riduca i diritti del
+     Licenziatario. La cessione ha effetto dalla comunicazione al
+     Licenziatario, anche tramite il Software o il Sito.
+
+18. CONTATTI
+
+Antonino Miccio
+[indirizzo completo da completare]
+C.F. [da completare] — P.IVA [da completare, se attribuita]
+info@antoninomiccio.com
+PEC: [da completare, se disponibile]
+
+Le comunicazioni previste da questo contratto, comprese quelle di recesso, di
+reclamo e relative alla privacy, possono essere inviate all'indirizzo email
+indicato.
+
+19. APPROVAZIONE SPECIFICA (artt. 1341 e 1342 c.c.)
+
+19.1 Ai sensi degli articoli 1341 e 1342 del codice civile, il Licenziatario
+     dichiara di aver letto e di approvare specificamente, con separata
+     accettazione, le seguenti clausole: 3.3 (modifica delle funzioni), 4.3 e
+     4.4 (blocco alla scadenza della prova; limiti alla prova), 5.1 (blocco
+     alla scadenza della Licenza annuale), 6.2 e 6.3 (attivazione e verifica
+     solo via Internet; blocco in mancanza di verifica), 6.4, 6.6 e 6.7
+     (limiti allo spostamento, alla cessione e alle copie), 7 (limitazioni),
+     8.2 (componenti di terzi), 9.2 e 15 (modifiche del contratto), 12.2
+     (esclusione di garanzia), 13 (limitazione di responsabilità), 14.2 e
+     14.4 (clausola risolutiva espressa e ritenzione dei corrispettivi), 16.2
+     (foro competente), 17.4 (cessione del contratto da parte del
+     Licenziante).
+19.2 Nei confronti del Consumatore restano ferme le tutele degli articoli
+     33-38 del Codice del consumo: l'approvazione del punto 19.1 non rende
+     efficaci le clausole che la legge considera vessatorie a suo danno.
+
+ALLEGATO — MODULO DI RECESSO
+(compilare e restituire il presente modulo solo se si desidera recedere dal
+contratto)
+
+— Destinatario: Antonino Miccio, [indirizzo completo da completare],
+  info@antoninomiccio.com
+— Con la presente io/noi (*) notifico/notifichiamo (*) il recesso dal
+  mio/nostro (*) contratto di licenza del Software Virty, Chiave di licenza:
+  ____________________
+— Ordinato il: ____________
+— Nome del/dei consumatore/i: ____________________
+— Indirizzo del/dei consumatore/i: ____________________
+— Firma del/dei consumatore/i (solo se il modulo è inviato in versione
+  cartacea): ____________________
+— Data: ____________
+(*) Cancellare la dicitura inutile.
+
+
+================================================================================
+PART II — ENGLISH (translation)
+================================================================================
+
+READ CAREFULLY. This agreement is concluded when the User, before installing
+or activating Virty, ticks the box "I accept the licence agreement" in the
+installer, in the Software or on the purchase page. By a second, separate
+tick, the Licensee specifically approves the clauses listed in section 19. If
+the User does not accept, the User must not install or use Virty. A copy of
+this agreement remains available in the installation folder and on the
+Website.
+
+1. DEFINITIONS
+
+1.1 "Licensor": Antonino Miccio, author of Virty and owner of all rights in
+    it. Contact details are in section 18.
+1.2 "Licensee" or "User": the natural or legal person who installs or uses
+    Virty. Anyone accepting this agreement on behalf of a company or
+    organisation states that they are authorised to do so; in that case the
+    Licensee is the company or organisation.
+1.3 "Software" or "Virty": the Virty program for Windows and macOS in
+    executable form, including the installer, updates, documentation,
+    accessory components (such as the temporary agent for remote P2V) and
+    Licence Files.
+1.4 "Licence Key": the code in the format VRTY-XXXX-XXXX-XXXX-XXXX that the
+    Licensor delivers after purchase or in other cases it determines.
+1.5 "Licence": the right to use the Software purchased by the Licensee,
+    identified by a Licence Key, with the Edition, type, term and maximum
+    number of PCs stated in the Licence File.
+1.6 "PC": a single computer, physical or virtual, identified by the Software
+    through a code derived from its hardware and operating system
+    ("machine code").
+1.7 "Edition": Basic or Pro, as described in section 3.
+1.8 "Updates": new versions of the Software released by the Licensor after the
+    purchased version.
+1.9 "Licence File": the file digitally signed by the Licensor, obtained by
+    the Software through the licence server, that enables the Licence on a
+    specific PC.
+1.10 "Consumer": a natural person acting for purposes outside any trade,
+    business, craft or profession they carry on (Art. 3 of Italian
+    Legislative Decree no. 206 of 6 September 2005, the "Consumer Code").
+1.11 "Update Period": 12 (twelve) months from the start date stated in the
+    Licence File, or the longer period purchased with a renewal.
+1.12 "Website": the website or download page indicated by the Licensor for
+    the Software.
+1.13 "Offer": the quote, order or purchase page accepted by the Licensee.
+
+2. LICENCE GRANT
+
+2.1 The Licensor grants the Licensee a non-exclusive, non-transferable (except
+    as set out in section 6), non-sublicensable licence to use the Software,
+    limited to the Edition, licence type, term and number of PCs stated in
+    the Licence File.
+2.2 The Software is licensed, not sold. The Licensor retains all intellectual
+    property rights in the Software, the name "Virty", its logos and its
+    documentation. All rights not expressly granted are reserved.
+2.3 The Licensee may use the Software for its internal operations and to
+    perform migrations on behalf of its own customers, provided every PC on
+    which the Software is activated is covered by a valid Licence, within the
+    permitted number of PCs. The Software may be used only by the Licensee and
+    by its employees and contractors acting on its behalf: the Licensee's
+    customers are not authorised to use it. If the Software is activated on a
+    customer's PC, the Licensee must deactivate it when the service ends. The
+    temporary P2V agent may be installed, without an additional Licence, on
+    the computers being migrated only for the duration of the migration. The
+    Licensee warrants that it holds the authorisation of the owner of the
+    computers being migrated and of the target systems.
+
+3. EDITIONS
+
+3.1 Basic: allows migrations from Hyper-V to Proxmox VE and from Proxmox VE to
+    Hyper-V, with the related supporting functions. It does not allow other
+    migration directions or the functions reserved to the Pro Edition.
+3.2 Pro: allows the functions listed for the Pro Edition under section 3.3,
+    including the other migration directions (for example VMware ESXi, P2V of
+    physical computers, other virtualisation platforms) and the advanced
+    functions available in the version in use.
+3.3 The exact list of functions in each Edition is the one shown on the
+    Website at the time of purchase, and is set out in the order confirmation
+    sent by email. The Licensor may add functions to the Editions in Updates.
+    It will not remove from an already purchased Licence, for the versions
+    covered by the Licence, a function that was included in its Edition at
+    the time of purchase, unless this is required by changes to third-party
+    products or services, for security reasons or by law.
+
+4. FREE TRIAL
+
+4.1 The Software may be tried free of charge for 15 (fifteen) days from the
+    first activation of the trial on a PC. Activating the trial requires an
+    Internet connection, as set out in section 6.2.
+4.2 During the trial only the functions of the Basic Edition are available.
+4.3 When the trial ends, without a valid Licence the Software is blocked and
+    does not allow new migrations or other operations to be started, except
+    as provided in section 6.9.
+4.4 The trial is for evaluating the Software only and is granted once per PC.
+    Reinstalling the Software, changing the identity of the PC, using new
+    physical or virtual PCs or any other means to obtain new trials is
+    prohibited. Successive trials, even on different PCs, may not be used to
+    use the Software on an ongoing basis without purchasing a Licence. The
+    Licensor may refuse or end trials it considers abusive.
+4.5 The trial is provided "as is", without any warranty and without support.
+
+5. LICENCE TYPES AND WITHDRAWAL
+
+5.1 Annual licence: grants use of the Software and Updates for 12 (twelve)
+    months from the start date stated in the Licence File. If not renewed,
+    the Software is blocked on expiry as described in section 4.3.
+5.2 Perpetual licence: grants use, without time limit, of the versions of the
+    Software released during the Update Period. Versions released after that
+    period are not included; to obtain them the Licensee must purchase an
+    update renewal, if offered. The Software keeps working with the included
+    versions after the Update Period ends. For Consumers, section 12.3
+    remains unaffected.
+5.3 Prices, payment terms and renewal terms are those stated in the Offer and
+    are not part of this agreement, unless otherwise agreed in writing.
+5.4 A Consumer who buys a Licence at a distance may withdraw from the
+    contract, without giving reasons, within 14 (fourteen) days of its
+    conclusion, by sending the Licensor an explicit statement, including by
+    using the attached form, to the email address in section 18. The Licensor
+    refunds all payments received within 14 (fourteen) days of receiving the
+    withdrawal, using the same means of payment the Consumer used unless
+    otherwise agreed, at no cost to the Consumer.
+5.5 The Consumer loses the right of withdrawal if, before the Licence Key is
+    delivered, the Consumer expressly requested that supply begin during the
+    withdrawal period, acknowledged that the right of withdrawal is thereby
+    lost, and the Licensor confirmed that consent and acknowledgement on a
+    durable medium, for example by email (Art. 59(1)(o) Consumer Code). If any
+    of these conditions is missing, withdrawal remains possible after
+    activation.
+5.6 After withdrawal the Licensor deactivates the Licence and the Consumer
+    must stop using the Software. A Licensee who is not a Consumer has no
+    right of withdrawal unless agreed otherwise in writing.
+
+6. PC BINDING, ACTIVATION AND TRANSFER
+
+6.1 Each Licence is valid for the number of PCs stated in the Licence File.
+6.2 The Licence and the trial are activated only via the Internet, through
+    the Licensor's licence server (https://license.antoninomiccio.com).
+    Activation without the Internet is not available. For activation, for the
+    trial and for the periodic checks in section 6.3, the PC must be able to
+    connect to the Internet and reach the licence server.
+6.3 Licences periodically check their validity with the licence server,
+    normally every 7 (seven) days. If the check cannot be
+    made, the Software keeps working for a grace period, normally 30 (thirty)
+    days. After that period without a successful check, the Software is
+    blocked as described in section 4.3 until the check succeeds again. The
+    actual intervals are stated in the Licence File and may not be less
+    favourable than those above.
+6.4 The Licensee may move a Licence to another PC by first deactivating it on
+    the previous PC, from the Software or through the Licensor. If the
+    previous PC is no longer available, the Licensor may require a written
+    statement that the Software has been uninstalled. The Licensor may refuse
+    frequent or unusual transfers that indicate use contrary to section 6.1.
+6.5 Major hardware changes or reinstalling the operating system may change
+    the machine code and require a new activation. In such cases the Licensee
+    may contact the Licensor, who will normally release the old activation.
+6.6 An annual Licence may not be assigned to third parties without the
+    Licensor's written consent, which will not be unreasonably withheld on a
+    transfer of the Licensee's business or business unit. A perpetual Licence
+    may be assigned to a third party only in full, for all the PCs it covers,
+    provided that the assignor deactivates it on all PCs and keeps no usable
+    copy of the Software, the assignee accepts this agreement, and the
+    Licensor receives written notice with the assignee's details. The Licensor
+    then issues the Licence in the assignee's name. In no case may a Licence
+    valid for several PCs be split between different parties.
+6.7 Each instance of the Software running on a PC, physical or virtual, counts
+    as a separate PC, even if obtained by cloning, copying or restoring a
+    virtual machine or disk image, and even if the machine code is identical.
+    Using clones, copies, snapshots, restores or changes to the system date
+    and time to use the Software on more PCs than permitted, to extend the
+    trial or the term of a Licence, or to avoid the periodic check is
+    prohibited.
+6.8 If the licence server remains unreachable for reasons attributable to
+    the Licensor beyond the grace period in section 6.3, the Licensor, at no
+    cost to the Licensee, restores the service or publishes an Update or an
+    extension that prevents the Software from being blocked for holders of a
+    valid Licence. If the Licensor permanently stops operating the licence
+    server, it gives at least 90 (ninety) days' notice and makes available
+    free of charge an Update allowing perpetual Licences, and annual Licences
+    until their expiry, to be used without online checks.
+6.9 The block under sections 4.3, 5.1 and 6.3 prevents new operations from
+    starting but does not interrupt an operation already in progress, which
+    may be completed. Even while the Software is blocked, the User can still
+    view logs, enter a Licence Key, deactivate the Licence and change the
+    settings. The Software warns the User at least 7 (seven) days before the
+    trial, an annual Licence or the grace period expires.
+
+7. RESTRICTIONS
+
+7.1 Except as permitted by mandatory law (in particular Articles 64-ter and
+    64-quater of Italian Law no. 633 of 22 April 1941, implementing Directive
+    2009/24/EC), the Licensee may not:
+    a) decompile, disassemble or attempt to derive the source code of the
+       Software;
+    b) modify, translate or create derivative works of the Software;
+    c) circumvent, disable or tamper with the licensing system, the trial,
+       the signature check or the machine code, or help others do so;
+    d) create, distribute or use keys, licences or Licence Files not issued
+       by the Licensor;
+    e) distribute, sell, rent, lend, sublicense or make the Software or the
+       Licence Key available to third parties, including as an online
+       service, except as permitted by sections 2.3, 6.6 and 7.3;
+    f) remove or alter copyright notices, trademarks or the digital signature
+       of the Software.
+7.2 The Licensee may make the copies of the Software strictly necessary for
+    installation and one backup copy.
+7.3 Publishing the installation files in a public repository grants no rights
+    beyond this agreement, except the minimum viewing and in-platform copying
+    rights required by the hosting service's terms.
+
+8. THIRD-PARTY COMPONENTS
+
+8.1 The Software contains third-party libraries distributed under open source
+    licences (for example MIT, Apache 2.0, BSD). Their notices are listed in
+    the THIRD-PARTY-NOTICES.txt file distributed with the Software. Those
+    components are governed by their own licences, which prevail over this
+    agreement to the extent they require.
+8.2 Some external tools are not part of the Software and are not distributed
+    with it, for example qemu-img, the VirtIO drivers and hypervisor tools.
+    When the Software downloads them, it does so from the sources listed in
+    the THIRD-PARTY-NOTICES.txt file, verifying their integrity where
+    possible, and those components remain subject to their own licences (for
+    example the GPL). The Licensor is not liable for the content and operation
+    of those components, but remains liable, within the limits of section 13,
+    for the choice of source and for their integration with the Software.
+8.3 Hyper-V, Windows, Proxmox, VMware, ESXi, XCP-ng, XenServer, KVM, macOS and
+    the other trademarks mentioned belong to their respective owners. Virty
+    is not affiliated with or endorsed by them.
+
+9. UPDATES AND SUPPORT
+
+9.1 The Software may check for Updates and offer to install them. Updates are
+    digitally signed.
+9.2 Updates are subject to this agreement. If an Update comes with a new
+    version of the agreement, it is shown to the User before installation and
+    applies only if the User accepts it. Otherwise the User may keep using the
+    version already installed on the previous terms.
+9.3 Support is not included in the Licence unless otherwise agreed in
+    writing.
+
+10. DATA AND PRIVACY
+
+10.1 The controller is the Licensor (contact details in section 18).
+10.2 Data processed: the Licence Key; the machine code, which is pseudonymised
+     personal data; the PC name, if provided; the Software version; the
+     Licence data; the IP address and date and time of each request to the
+     licence server; for purchases, identification, contact, billing and
+     payment data. For the trial only the machine code and the version are
+     sent, and the server records the IP address and date. Reading the PC
+     identifiers is strictly necessary to provide the service requested by the
+     User (Art. 122 of Italian Legislative Decree no. 196 of 30 June 2003).
+10.3 Purposes and legal bases (Regulation (EU) 2016/679, "GDPR"): managing
+     trials, activation, checks and transfers of Licences (performance of the
+     contract or pre-contractual steps, Art. 6(1)(b)); preventing abuse and
+     protecting the Licensor's rights (legitimate interest, Art. 6(1)(f));
+     complying with tax and accounting obligations (legal obligation,
+     Art. 6(1)(c)). Providing the data is necessary: without it the trial and
+     the Licence cannot be activated.
+10.4 Recipients: providers processing the data on the Licensor's behalf as
+     processors (licence-server hosting, email, sales and payment platform,
+     accountant) and authorities where required by law. The data is not sold
+     or used for advertising. If a provider is located outside the European
+     Economic Area, the transfer relies on an adequacy decision of the
+     European Commission or on standard contractual clauses.
+10.5 When the Software checks for Updates or downloads the external components
+     of section 8.2, it also connects to the third-party services hosting
+     those files (for example GitHub). They receive the PC's IP address and
+     process it as independent controllers under their own privacy notices.
+10.6 Retention: Licence data for the term of the Licence and no more than 24
+     months after its expiry or termination (for perpetual Licences, no more
+     than 24 months after the last check); trial data for no more than 24
+     months after the last activity; billing data for 10 (ten) years, as
+     required by law (Art. 2220 Italian Civil Code).
+10.7 Data about virtual machines, hosts, credentials and migrated disks stays
+     on the User's PC and on the systems the User specifies. The Software
+     does not send it to the Licensor. Saved passwords, if the User chooses to
+     save them, stay in the operating system's protected store (Windows
+     Credential Manager or macOS Keychain).
+10.8 Data subjects may exercise their rights of access, rectification,
+     erasure, restriction and portability (Arts. 15-20 GDPR) by writing to the
+     Licensor and may at any time OBJECT to processing based on legitimate
+     interest (Art. 21 GDPR). They may lodge a complaint with the Italian Data
+     Protection Authority (Garante per la protezione dei dati personali,
+     www.garanteprivacy.it).
+
+11. USER RESPONSIBILITIES
+
+11.1 Migrating virtual machines and physical computers is a delicate
+     operation. Before each migration the User must have a complete, verified
+     and restorable backup of the systems and data involved.
+11.2 The User is responsible for choosing the options, for checking the
+     result of the migration before putting migrated systems into production
+     or deleting the originals, and for holding the licences required for the
+     migrated operating systems and programs.
+11.3 The Software flags risky options with warnings and confirmation
+     requests, but leaves the final decision to the User. The consequences of
+     choices confirmed by the User are the User's responsibility.
+
+12. WARRANTY
+
+12.1 The Licensor warrants that it has the right to grant this licence.
+12.2 Except for section 12.1 and as required by mandatory law, the Software is
+     provided "as is" and "as available". The Licensor does not warrant that
+     the Software is error-free, will run without interruption, is compatible
+     with every configuration or that every migration will succeed.
+12.3 If the Licensee is a Consumer, the Licensor is liable for lack of
+     conformity of the Software under Articles 135-octies et seq. of the
+     Consumer Code, and the Consumer is entitled to the remedies provided
+     there (bringing into conformity, price reduction, termination). The
+     Licensor supplies the Consumer free of charge with the corrective and
+     security updates needed to keep the Software in conformity for the term
+     of an annual Licence or, for a perpetual Licence, for the period the
+     Consumer can reasonably expect. The Update Period limit in section 5.2
+     covers only new versions and new functions. Sections 12.2, 13.1, 13.2 and
+     17.3 do not apply to a Consumer to the extent they would exclude or limit
+     those rights.
+
+13. LIMITATION OF LIABILITY
+
+13.1 To the maximum extent permitted by law, the Licensor is not liable for
+     indirect or consequential damages, loss or corruption of data, system or
+     business downtime, loss of profit, loss of customers or recovery costs
+     arising from the use of or inability to use the Software.
+13.2 In any event the Licensor's total liability for any damage related to
+     the Software does not exceed the amount paid by the Licensee for the
+     Licence concerned: for a perpetual Licence, the purchase price plus any
+     update renewals; for an annual Licence, the fee for the year in which the
+     event occurred. For the free trial the Licensor is liable only in the
+     cases in section 13.3.
+13.3 The limitations in sections 13.1 and 13.2 do not apply in case of wilful
+     misconduct or gross negligence of the Licensor or breach of obligations
+     arising from public-policy rules (Art. 1229 of the Italian Civil Code),
+     to personal injury, to the Consumer rights in section 12.3, or in other
+     cases where the law does not allow liability to be limited.
+
+14. TERM AND TERMINATION
+
+14.1 This agreement takes effect on acceptance and remains in force: for the
+     trial, until it expires; for annual Licences, until the Licence or its
+     renewal expires; for perpetual Licences, indefinitely. In all cases it is
+     subject to termination under section 14.2.
+14.2 This agreement terminates automatically under Art. 1456 of the Italian
+     Civil Code, once the Licensor declares in writing that it is relying on
+     this clause, if the Licensee:
+     a) circumvents or tampers with the licensing system or uses keys or
+        Licence Files not issued by the Licensor (sections 4.4, 6.7, 7.1(c)
+        and (d));
+     b) distributes or makes the Software available to third parties in
+        breach of section 7.1(e);
+     c) fails to pay the amount due within 15 (fifteen) days of a written
+        reminder.
+     For other breaches of sections 2.1, 2.3, 6 and 7, the Licensor may
+     terminate this agreement if the Licensee does not remedy the breach
+     within 15 (fifteen) days of written notice.
+14.3 On termination the Licensee must stop using the Software and uninstall
+     it. When the trial or a non-renewed annual Licence expires, the Software
+     may remain installed, blocked as described in section 4.3, pending a
+     Licence. Sections 1, 2.2, 7, 8, 10, 11, 12, 13, 14.3, 14.4, 16 and 17
+     survive termination.
+14.4 If this agreement is terminated for breach by a Licensee who is not a
+     Consumer, fees already paid are retained by the Licensor, without
+     prejudice to compensation for further loss. For Consumers the statutory
+     rules apply. If the amount paid is refunded or charged back for any
+     reason, the Licence ends.
+
+15. CHANGES TO THIS AGREEMENT
+
+15.1 The Licensor may change this agreement only for valid reasons
+     (compliance with law, security, technical evolution of the Software or
+     of the licensing system) and in the manner set out in section 9.2. The
+     new version applies to Updates accepted after its publication and to
+     subsequent renewals. Changes involve no additional cost and do not alter
+     the price, term, Edition or number of PCs of Licences already purchased.
+15.2 If a change to the Software or the agreement has a more than minor
+     negative impact on a Consumer's use of the Software, the Consumer may
+     terminate the contract at no cost within 30 (thirty) days of being
+     informed, with a refund of the part of the price for the unused period.
+
+16. GOVERNING LAW AND JURISDICTION
+
+16.1 This agreement is governed by Italian law. The United Nations Convention
+     on Contracts for the International Sale of Goods does not apply. If the
+     Licensee is a Consumer resident in another country, the choice of
+     Italian law does not deprive the Consumer of the protection of the
+     mandatory rules of their country of residence.
+16.2 For disputes with Licensees who are not Consumers, the Court of [city to
+     be completed] has exclusive jurisdiction. For disputes with Consumers,
+     the court of the Consumer's place of residence or domicile has
+     jurisdiction, and a Consumer resident in another Member State of the
+     European Union may also sue in the courts of that State.
+
+17. FINAL PROVISIONS
+
+17.1 If any clause is found invalid, the others remain valid.
+17.2 Failure to exercise a right does not constitute a waiver.
+17.3 This agreement, together with the Licence File and any accepted Offer,
+     constitutes the entire agreement between the parties concerning the
+     Software.
+17.4 The Licensee consents in advance, under Art. 1407 of the Italian Civil
+     Code, to the Licensor assigning this agreement and the Licences to a
+     business or company it establishes or controls, or to the acquirer of
+     the business relating to the Software, without reducing the Licensee's
+     rights. The assignment takes effect upon notice to the Licensee,
+     including through the Software or the Website.
+
+18. CONTACT
+
+Antonino Miccio
+[full postal address to be completed]
+Tax code [to be completed] — VAT no. [to be completed, if assigned]
+info@antoninomiccio.com
+Certified email (PEC): [to be completed, if available]
+
+Notices under this agreement, including withdrawal, complaints and privacy
+requests, may be sent to the email address above.
+
+19. SPECIFIC APPROVAL (Articles 1341 and 1342 of the Italian Civil Code)
+
+19.1 Under Articles 1341 and 1342 of the Italian Civil Code, the Licensee
+     declares that it has read and, by separate acceptance, specifically
+     approves the following clauses: 3.3 (changes to functions), 4.3 and 4.4
+     (block when the trial ends; trial limits), 5.1 (block when an annual
+     Licence expires), 6.2 and 6.3 (activation and checks via the Internet
+     only; block without a successful check), 6.4, 6.6 and 6.7 (limits on
+     moving, assigning and copying), 7 (restrictions), 8.2 (third-party
+     components), 9.2 and 15 (changes to the agreement), 12.2 (warranty
+     exclusion), 13 (limitation of liability), 14.2 and 14.4
+     (express termination clause and retention of fees), 16.2 (jurisdiction),
+     17.4 (assignment of the agreement by the Licensor).
+19.2 For Consumers, the protections of Articles 33-38 of the Consumer Code
+     are unaffected: the approval in section 19.1 does not make effective any
+     clause that the law treats as unfair to them.
+
+ANNEX — WITHDRAWAL FORM
+(complete and return this form only if you wish to withdraw from the
+contract)
+
+— To: Antonino Miccio, [full postal address to be completed],
+  info@antoninomiccio.com
+— I/We (*) hereby give notice that I/we (*) withdraw from my/our (*)
+  licence contract for the Virty Software, Licence Key:
+  ____________________
+— Ordered on: ____________
+— Name of consumer(s): ____________________
+— Address of consumer(s): ____________________
+— Signature of consumer(s) (only if this form is sent on paper):
+  ____________________
+— Date: ____________
+(*) Delete as appropriate.
